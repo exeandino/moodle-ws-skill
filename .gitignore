@@ -1,0 +1,7 @@
+*.log
+*.bak
+*.json.backup*
+mensajes_respondidos.json
+secrets/
+key.txt
+__pycache__/
